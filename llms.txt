@@ -1,0 +1,10 @@
+# KubeSREAI
+
+> AI SRE that never leaves your network. Your clusters. Your network. Your AI.
+
+KubeSREAI is an AI SRE for your whole estate, built for air-gapped networks. It starts with Kubernetes, where it works today. It finds the root cause of an incident and proposes a fix, and nothing changes until a person approves it. It is built for teams whose security review rules out tools that send data to a vendor's cloud.
+
+## Pages
+- [Home](https://www.kubesreai.com/): what KubeSREAI is and what it covers.
+- [FAQ](https://www.kubesreai.com/faq/): short answers to common questions.
+- ['Self-hosted' AI ops tools often still send your data out](https://www.kubesreai.com/blog/self-hosted-ai-ops-tools-still-send-your-data-out/): why that matters for regulated and isolated teams, and five questions to ask.
