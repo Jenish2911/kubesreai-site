@@ -7,4 +7,11 @@ KubeSREAI is an AI SRE for your whole estate, built for air-gapped networks. It 
 ## Pages
 - [Home](https://www.kubesreai.com/): what KubeSREAI is and what it covers.
 - [FAQ](https://www.kubesreai.com/faq/): short answers to common questions.
+- [The rush to put AI into live systems is widening the attack surface](https://www.kubesreai.com/blog/the-rush-to-put-ai-into-live-systems-is-widening-the-attack-surface/): what each new AI tool adds to the attack surface, and five questions to ask before you add the next one.
+- [What an AI SRE is, and why air-gapped teams have been left out](https://www.kubesreai.com/blog/what-an-ai-sre-is-and-why-air-gapped-teams-have-been-left-out/): what an AI SRE does, where it usually runs, and what it takes to serve teams whose data can't leave their network.
+- [AI or compliance? Why regulated teams feel they must pick one](https://www.kubesreai.com/blog/ai-or-compliance-why-regulated-teams-feel-they-must-pick-one/): why AI for operations stalls in security review at regulated companies, and why where the AI runs settles most of it.
+- [Root cause vs symptom: why the first alert is rarely the problem](https://www.kubesreai.com/blog/root-cause-vs-symptom-why-the-first-alert-is-rarely-the-problem/): why the loudest alert misleads during an incident, and how experienced on-call engineers find the real cause.
+- [On call over the holidays: making a thin team's night calmer](https://www.kubesreai.com/blog/on-call-over-the-holidays-making-a-thin-teams-night-calmer/): practical, mostly free ways to make holiday on-call shifts calmer for a smaller team.
+- [Human approval for AI fixes: where to draw the line](https://www.kubesreai.com/blog/human-approval-for-ai-fixes-where-to-draw-the-line/): which AI actions are safe to automate, which need a person's yes, and what a good approval step looks like.
+- [What "air-gapped" really means, and what it doesn't](https://www.kubesreai.com/blog/what-air-gapped-really-means-and-what-it-doesnt/): what an air-gapped network is in a security review, the setups that get confused with it, and what software needs to run in one.
 - ['Self-hosted' AI ops tools often still send your data out](https://www.kubesreai.com/blog/self-hosted-ai-ops-tools-still-send-your-data-out/): why that matters for regulated and isolated teams, and five questions to ask.
